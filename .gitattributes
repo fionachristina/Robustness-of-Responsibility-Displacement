@@ -1,0 +1,5 @@
+* text=auto
+*.pdf binary
+*.eps -text
+*.ipynb -text
+*.csv -text

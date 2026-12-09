@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "Please cite this secondary analysis and the original study by Jolly et al. (2026), DOI 10.1007/s10551-025-06034-5."
+type: software
+title: "Robustness of Responsibility Displacement under Algorithmic Control"
+authors:
+  - family-names: Ochieng
+    given-names: Fiona
+version: 3.0.0
+date-released: "2026-12-09"
+repository-code: "https://github.com/fionachristina/Robustness-of-Responsibility-Displacement"
+license: MIT
+keywords:
+  - business ethics
+  - algorithmic decision-making
+  - responsibility attribution
+  - secondary analysis

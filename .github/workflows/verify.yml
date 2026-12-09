@@ -1,0 +1,26 @@
+name: Verify release artifacts
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify the notebook and release manifest
+        run: python scripts/verify_release.py
+      - name: Verify participant-level files are ignored
+        run: |
+          git check-ignore data/raw/study1.sav data/raw/study2.sav data/processed/participant_rows.csv
+          if git ls-files '*.sav' '*.zsav' '*.por' | grep -q .; then
+            exit 1
+          fi

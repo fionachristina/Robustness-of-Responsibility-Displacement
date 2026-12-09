@@ -1,0 +1,9 @@
+Measure,Unit,Affording,Restricting,Difference,CI low,CI high
+Self rating,Rating points,3.4112903,2.7575758,-0.65371457,-0.9103739,-0.38682796
+Published maximum external rating,Rating points,3.3467742,4.0606061,0.71383187,0.46969697,0.95043988
+Mean external rating,Rating points,2.8198925,3.479798,0.65990551,0.44476621,0.87912186
+External actors rated ≥4,Actors,0.83064516,1.6060606,0.77541544,0.51050831,1.0420821
+Maximum external minus self,Rating points,-0.064516129,1.3030303,1.3675464,0.98743891,1.7480816
+Mean external minus self,Rating points,-0.59139785,0.72222222,1.3136201,0.94948273,1.6742058
+Self rated ≥4,Probability,0.5,0.27272727,-0.22727273,-0.33971163,-0.10923754
+Any external actor rated ≥4,Probability,0.49193548,0.78787879,0.2959433,0.18597263,0.41058162

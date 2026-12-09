@@ -1,0 +1,13 @@
+Study,Outcome model,Adjustment,Indirect count difference,CI low,CI high,N,Observed mediator levels,Valid bootstrap draws
+1,Linear count,Unadjusted,0.082408997,-0.023146588,0.20830528,276,16,1990
+1,Negative binomial,Unadjusted,0.067241715,-0.0232914,0.17081303,276,16,1990
+1,Bounded binomial,Unadjusted,0.080111835,-0.022049988,0.20870888,276,16,1990
+1,Linear count,Both baseline traits,0.076040587,-0.019272116,0.19205427,276,16,1987
+1,Negative binomial,Both baseline traits,0.060198715,-0.021117477,0.15291932,276,16,1987
+1,Bounded binomial,Both baseline traits,0.073453797,-0.018140197,0.1921606,276,16,1987
+2,Linear count,Unadjusted,0.10143029,0.018741732,0.21853672,256,5,1999
+2,Negative binomial,Unadjusted,0.09567887,0.018398141,0.2040823,256,5,1999
+2,Bounded binomial,Unadjusted,0.09791723,0.0177167,0.21400564,256,5,1999
+2,Linear count,Both baseline traits,0.10055667,0.012970949,0.21064343,256,5,1999
+2,Negative binomial,Both baseline traits,0.094742856,0.014179072,0.20188659,256,5,1999
+2,Bounded binomial,Both baseline traits,0.096296867,0.012176946,0.20602658,256,5,1999

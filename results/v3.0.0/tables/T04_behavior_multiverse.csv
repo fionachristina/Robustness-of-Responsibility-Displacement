@@ -1,0 +1,31 @@
+Study,Model,Specification,N,Difference,CI low,CI high
+1,Mean count,Unadjusted,276,1.2260504,0.90095106,1.5511498
+1,Negative binomial,Unadjusted,276,1.2260504,0.88740139,1.5646995
+1,Bounded binomial,Unadjusted,276,1.2260504,0.90332012,1.5487807
+1,Ordinal count,Unadjusted,276,1.143104,0.81554958,1.4706584
+1,Clustered item logit,Unadjusted,276,1.2260504,0.90214602,1.5499548
+1,Mean count,Baseline traits,276,1.2140567,0.88622426,1.5418891
+1,Negative binomial,Baseline traits,276,1.2184142,0.88020207,1.5566262
+1,Bounded binomial,Baseline traits,276,1.2137974,0.89084273,1.5367521
+1,Ordinal count,Baseline traits,276,1.1192123,0.79236393,1.4460607
+1,Clustered item logit,Baseline traits,276,1.2138138,0.88939318,1.5382344
+1,Mean count,Pass both pre-task checks,270,1.2165084,0.88733966,1.5456772
+1,Negative binomial,Pass both pre-task checks,270,1.2165084,0.87403418,1.5589827
+1,Bounded binomial,Pass both pre-task checks,270,1.2165084,0.88979181,1.543225
+1,Ordinal count,Pass both pre-task checks,270,1.1347028,0.80307992,1.4663257
+1,Clustered item logit,Pass both pre-task checks,270,1.2165084,0.88857668,1.5444402
+2,Mean count,Unadjusted,256,1.269306,0.95219531,1.5864166
+2,Negative binomial,Unadjusted,256,1.269306,0.91970696,1.618905
+2,Bounded binomial,Unadjusted,256,1.269306,0.95463155,1.5839804
+2,Ordinal count,Unadjusted,256,1.0972591,0.77085651,1.4236616
+2,Clustered item logit,Unadjusted,256,1.269306,0.95339693,1.585215
+2,Mean count,Baseline traits,256,1.2783793,0.95665446,1.6001041
+2,Negative binomial,Baseline traits,256,1.2803381,0.92582482,1.6348514
+2,Bounded binomial,Baseline traits,256,1.2775643,0.96181756,1.593311
+2,Ordinal count,Baseline traits,256,1.1139161,0.78568848,1.4421437
+2,Clustered item logit,Baseline traits,256,1.2775904,0.9602742,1.5949066
+2,Mean count,Pass both pre-task checks,252,1.2267339,0.90835366,1.5451142
+2,Negative binomial,Pass both pre-task checks,252,1.2267339,0.87669369,1.5767742
+2,Bounded binomial,Pass both pre-task checks,252,1.2267339,0.91083847,1.5426294
+2,Ordinal count,Pass both pre-task checks,252,1.0539086,0.72683948,1.3809777
+2,Clustered item logit,Pass both pre-task checks,252,1.2267339,0.9095793,1.5438885

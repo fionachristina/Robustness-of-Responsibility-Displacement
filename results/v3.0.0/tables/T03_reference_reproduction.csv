@@ -1,0 +1,19 @@
+Study,Published-direction path,Estimate,CI low,CI high,Published estimate,Difference from published,Scale,N,Valid bootstrap draws
+1,Manipulation check (Welch),1.3794118,1.1431412,1.6156823,1.38,-0.00058823529,Rating points,276,
+1,"H1: assignment → count, conditional",-0.77861232,-1.0154621,-0.5417625,-0.78,0.0013876811,Log mean,276,
+1,H2: assignment → early self-rating,0.47641807,0.30301537,0.64982076,0.48,-0.0035819328,Rating points,276,
+1,H2: early self-rating → count,-0.091827257,-0.22703749,0.04338298,-0.09,-0.0018272572,Log mean,276,
+1,H2: product of paths,-0.043748164,-0.11210285,0.018378533,-0.044,0.00025183561,Log mean,276,1991
+2,Manipulation check (Welch),1.1856984,0.92926549,1.4421314,1.19,-0.0043015521,Rating points,255,
+2,"H1: assignment → count, conditional",-1.1035348,-1.4258282,-0.78124142,-1.1,-0.0035348153,Log mean,256,
+2,H2: assignment → early self-rating,0.57502444,0.30437584,0.84567304,0.58,-0.0049755621,Rating points,256,
+2,H2: early self-rating → count,-0.14461102,-0.27435299,-0.014869058,-0.14,-0.0046110237,Log mean,256,
+2,H2: product of paths,-0.083154873,-0.19269841,-0.018382152,-0.083,-0.00015487261,Log mean,256,1999
+2,H3: count → late self rating,-0.1211096,-0.18919615,-0.053023047,-0.12,-0.0011095981,Rating points per choice,256,
+2,H3: count → late max rating,0.082124604,0.03028036,0.13396885,0.08,0.0021246043,Rating points per choice,256,
+2,H3 global fit: chi-square,8.7883018,,,8.79,-0.001698164,Fit index,256,
+2,H3 global fit: df,6,,,6,0,Fit index,256,
+2,H3 global fit: p,0.18583853,,,0.186,-0.00016147251,Fit index,256,
+2,H3 global fit: CFI,0.99481939,,,0.99,0.0048193886,Fit index,256,
+2,H3 global fit: RMSEA,0.042689806,,,0.04,0.0026898056,Fit index,256,
+2,H3 global fit: SRMR,0.04002395,,,0.04,2.3949998e-05,Fit index,256,

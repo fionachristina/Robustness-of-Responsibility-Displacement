@@ -1,0 +1,9 @@
+Comparison,Wald chi-square,df,p,Difference (pp),CI low (pp),CI high (pp)
+"Equal effects across four dilemmas, Study 1",3.0365839,3,0.38601898,,,
+"Equal effects across four dilemmas, Study 2",4.0460392,3,0.25653545,,,
+Equal centered dilemma effect profiles across studies,4.2686474,3,0.23387821,,,
+Study 2 − Study 1 average effect,,,0.85419167,1.0813886,-10.429149,12.761172
+Study 2 − Study 1: Loyalty points,,,0.79183502,-1.8536065,-15.530981,12.178209
+Study 2 − Study 1: Wrong room,,,0.34123585,-6.5927984,-20.122059,7.4728369
+Study 2 − Study 1: Booking fee,,,0.82520415,1.8233364,-14.422868,17.963672
+Study 2 − Study 1: Checkout fee,,,0.18394075,10.948623,-5.0180697,27.21847
